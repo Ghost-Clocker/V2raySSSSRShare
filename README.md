@@ -131,11 +131,10 @@
 👉[StarTrail官方网址入口](https://plinkc.top/#/register?code=jbMDxER5)  
 
 
-## 十七、[NiceDuck（好鸭）](https://x.haoya.io/register?code=g1axG9Gs)
+## 十七、[Bocchi](https://nozomi.bocchicloud.com/#/register?code=91WmiwF2)
 
-&emsp;&emsp;多入口隧道中转SS线路，国内多入口，高SLA保证高端大机场，低价格，高品质，速度拉满，有 "流量包" 套餐。节点包括：港，台，日，美，韩，新加坡等。全节点流媒体支持，包括ChatGPT/Netfilx/Disney+/Dazn/动画疯/Abema/DMM等，套餐可季付只要26元，**低至每月8元**。并且赠送Emby服务，数万部4K高清电影电视剧免费观看，热门综艺电视剧实时更新。**全场75折优惠码：`duck-75`**
-
-👉[NiceDuck官方网址入口](https://x.haoya.io/register?code=g1axG9Gs)
+&emsp;&emsp;节点协议 VLESS（含 REALITY），性价比极高。节点包括：港，台，日，美，韩，新加坡等。解锁 ChatGPT，Claude 等 AI 工具，不限制使用设备数，解锁多国流媒体。**150GB，低至每月8.8元**，峰值速率高达 1Gbps。
+👉[Bocchi官方网址入口](https://nozomi.bocchicloud.com/#/register?code=91WmiwF2)
 
 
 ## 十八、[Gatern](https://s.gtnb.net/invite/umKnm3kLJ2FF)
