@@ -134,6 +134,7 @@
 ## 十七、[Bocchi](https://nozomi.bocchicloud.com/#/register?code=91WmiwF2)
 
 &emsp;&emsp;节点协议 VLESS（含 REALITY），性价比极高。节点包括：港，台，日，美，韩，新加坡等。解锁 ChatGPT，Claude 等 AI 工具，不限制使用设备数，解锁多国流媒体。**150GB，低至每月8.8元**，峰值速率高达 1Gbps。
+
 👉[Bocchi官方网址入口](https://nozomi.bocchicloud.com/#/register?code=91WmiwF2)
 
 
