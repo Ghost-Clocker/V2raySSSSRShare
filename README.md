@@ -83,10 +83,10 @@
 👉[M78星云官方网址入口](https://m78star.cloud/#/register?code=FBpboMz4)
 
 
-## 十、[Fancy network](https://dash.justfancy.net/register?code=7UHw19XC)
-&emsp;&emsp;全千兆高速中转+IPLC专线线路不限速大机场，满足各种需求，特殊时期稳定不怕墙，8K秒开！节点地区包括香港，台湾，日本，新加坡，美国，韩国，英国，印度，尼日利亚等。解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN等主流流媒体。 解锁 ChatGPT。月套餐拥有120G大流量**新注册用户可享受88折。**
+## 十、[FlyintPro](https://go.flyintpro01.com/#/register?code=axAkHSGG)
+&emsp;&emsp;老牌高质量SS协议全专线IEPL大机场，服务器0日志记录，可固定IP。节点地区包括香港，台湾，日本，新加坡，美国，韩国，法国，意大利，哈萨克斯坦，巴西，印度尼西亚，德国，英国，加拿大，土耳其，俄罗斯，澳大利亚，瑞士，马来西亚，菲律宾，泰国，越南，乌克兰，印度等。解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN等主流流媒体。 解锁 ChatGPT。**提供不限时纯流量一次性套餐**,活动：**圣诞节优惠 8.8 折。（优惠码：`euGd00zW`）**
 
-👉[Fancy network官方网址入口](https://dash.justfancy.net/register?code=7UHw19XC)
+👉[FlyintPro官方网址入口](https://go.flyintpro01.com/#/register?code=axAkHSGG)
 
 
 ## 十一、[智连云](https://zzzzz8.com/#/register?code=7jc0LZYI)
